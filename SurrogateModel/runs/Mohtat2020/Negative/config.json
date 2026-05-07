@@ -1,0 +1,37 @@
+{
+  "config_dict": {
+    "N_bc": 1000,
+    "N_ic": 1000,
+    "N_pde": 500,
+    "Ny_bc": 1000,
+    "Ny_ic": 100,
+    "Ny_pde": 10000,
+    "b1_dim": 21,
+    "b2_dim": 1,
+    "device": "cuda",
+    "electrode": "Negative",
+    "epochs": 1000,
+    "hidden_dim": 200,
+    "loss_weights": [
+      0.01,
+      1000.0,
+      100
+    ],
+    "lr": 0.0005,
+    "lr_end_factor": 0.01,
+    "num_batches": 10,
+    "num_hidden_layers": 4,
+    "param_set": "Mohtat2020",
+    "scale_factor1": 0.2,
+    "scale_factor2": 2,
+    "scale_length1": [
+      0.5,
+      1.0
+    ],
+    "scale_length2": [
+      0.1,
+      1.0
+    ],
+    "t_tr": 20.0
+  }
+}

@@ -1,0 +1,98 @@
+2026-02-18 08:38:18,384 | INFO | Training started.
+2026-02-18 08:38:18,384 | INFO | run_dir: runs\Positive_004
+2026-02-18 08:38:18,384 | INFO | log_every: 10
+2026-02-18 08:39:54,819 | INFO | New best: val_loss=3.11e-04 at epoch=0 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:39:54,819 | INFO | epoch=0 | train_loss=6.28e+01 | val_loss=3.11e-04 | pde_loss=9.48e-01 | ic_loss=2.42e+01 | bc_loss=1.92e+00 | dd_loss=3.58e+01
+2026-02-18 08:40:13,790 | INFO | New best: val_loss=7.45e-05 at epoch=10 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:40:13,790 | INFO | epoch=10 | train_loss=1.98e+01 | val_loss=7.45e-05 | pde_loss=3.65e+00 | ic_loss=6.95e+00 | bc_loss=1.55e+00 | dd_loss=7.69e+00
+2026-02-18 08:40:35,175 | INFO | New best: val_loss=3.91e-05 at epoch=20 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:40:35,182 | INFO | epoch=20 | train_loss=1.29e+01 | val_loss=3.91e-05 | pde_loss=2.03e+00 | ic_loss=4.74e+00 | bc_loss=1.95e+00 | dd_loss=4.17e+00
+2026-02-18 08:40:54,147 | INFO | New best: val_loss=1.49e-05 at epoch=30 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:40:54,147 | INFO | epoch=30 | train_loss=4.94e+00 | val_loss=1.49e-05 | pde_loss=4.17e-01 | ic_loss=4.35e-01 | bc_loss=2.57e+00 | dd_loss=1.52e+00
+2026-02-18 08:41:13,479 | INFO | New best: val_loss=1.26e-05 at epoch=40 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:41:13,479 | INFO | epoch=40 | train_loss=3.89e+00 | val_loss=1.26e-05 | pde_loss=1.22e-01 | ic_loss=4.26e-01 | bc_loss=1.99e+00 | dd_loss=1.35e+00
+2026-02-18 08:41:33,518 | INFO | New best: val_loss=1.01e-05 at epoch=50 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:41:33,518 | INFO | epoch=50 | train_loss=3.28e+00 | val_loss=1.01e-05 | pde_loss=7.18e-02 | ic_loss=4.17e-01 | bc_loss=1.57e+00 | dd_loss=1.22e+00
+2026-02-18 08:41:54,653 | INFO | epoch=60 | train_loss=4.03e+00 | val_loss=1.38e-05 | pde_loss=1.99e-01 | ic_loss=5.56e-01 | bc_loss=1.63e+00 | dd_loss=1.65e+00
+2026-02-18 08:42:13,925 | INFO | New best: val_loss=5.94e-06 at epoch=70 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:42:13,925 | INFO | epoch=70 | train_loss=2.17e+00 | val_loss=5.94e-06 | pde_loss=1.46e-01 | ic_loss=3.51e-01 | bc_loss=9.42e-01 | dd_loss=7.26e-01
+2026-02-18 08:42:33,073 | INFO | epoch=80 | train_loss=2.45e+00 | val_loss=8.87e-06 | pde_loss=1.12e-01 | ic_loss=3.32e-01 | bc_loss=9.59e-01 | dd_loss=1.05e+00
+2026-02-18 08:42:52,075 | INFO | epoch=90 | train_loss=3.74e+00 | val_loss=1.24e-05 | pde_loss=4.75e-01 | ic_loss=5.14e-01 | bc_loss=1.20e+00 | dd_loss=1.55e+00
+2026-02-18 08:43:11,054 | INFO | New best: val_loss=4.10e-06 at epoch=100 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:43:11,054 | INFO | epoch=100 | train_loss=1.14e+00 | val_loss=4.10e-06 | pde_loss=6.75e-02 | ic_loss=2.56e-01 | bc_loss=2.64e-01 | dd_loss=5.49e-01
+2026-02-18 08:43:30,020 | INFO | epoch=110 | train_loss=1.69e+00 | val_loss=7.07e-06 | pde_loss=6.23e-02 | ic_loss=2.74e-01 | bc_loss=2.27e-01 | dd_loss=1.13e+00
+2026-02-18 08:43:48,996 | INFO | epoch=120 | train_loss=1.06e+00 | val_loss=4.41e-06 | pde_loss=5.75e-02 | ic_loss=2.32e-01 | bc_loss=1.76e-01 | dd_loss=5.94e-01
+2026-02-18 08:44:07,980 | INFO | epoch=130 | train_loss=1.63e+00 | val_loss=6.93e-06 | pde_loss=5.05e-02 | ic_loss=2.63e-01 | bc_loss=1.51e-01 | dd_loss=1.17e+00
+2026-02-18 08:44:26,964 | INFO | epoch=140 | train_loss=3.46e+00 | val_loss=1.55e-05 | pde_loss=7.87e-02 | ic_loss=3.33e-01 | bc_loss=2.00e-01 | dd_loss=2.84e+00
+2026-02-18 08:44:45,965 | INFO | epoch=150 | train_loss=2.10e+00 | val_loss=1.03e-05 | pde_loss=6.48e-02 | ic_loss=2.72e-01 | bc_loss=2.74e-01 | dd_loss=1.49e+00
+2026-02-18 08:44:46,360 | INFO | Early stopping triggered at epoch=150. No improvement in 50 epochs. best_val_loss=4.10234e-06 at epoch=100.
+2026-02-18 08:52:56,072 | INFO | New best: val_loss=2.38e-07 at epoch=152 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 08:52:56,072 | INFO | epoch=152 | train_loss=2.17e-01 | val_loss=2.38e-07 | pde_loss=8.90e-03 | ic_loss=3.18e-02 | bc_loss=1.95e-02 | dd_loss=4.37e-02
+2026-02-18 09:01:05,701 | INFO | New best: val_loss=1.31e-07 at epoch=154 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:01:05,701 | INFO | epoch=154 | train_loss=8.92e-02 | val_loss=1.31e-07 | pde_loss=3.98e-03 | ic_loss=2.31e-02 | bc_loss=4.72e-03 | dd_loss=1.71e-02
+2026-02-18 09:09:16,615 | INFO | New best: val_loss=1.11e-07 at epoch=156 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:09:16,615 | INFO | epoch=156 | train_loss=7.22e-02 | val_loss=1.11e-07 | pde_loss=3.18e-03 | ic_loss=2.18e-02 | bc_loss=3.96e-03 | dd_loss=1.38e-02
+2026-02-18 09:17:12,152 | INFO | New best: val_loss=1.02e-07 at epoch=158 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:17:12,152 | INFO | epoch=158 | train_loss=6.86e-02 | val_loss=1.02e-07 | pde_loss=3.07e-03 | ic_loss=2.16e-02 | bc_loss=2.71e-03 | dd_loss=1.35e-02
+2026-02-18 09:25:22,736 | INFO | New best: val_loss=9.93e-08 at epoch=160 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:25:22,736 | INFO | epoch=160 | train_loss=6.66e-02 | val_loss=9.93e-08 | pde_loss=2.83e-03 | ic_loss=2.02e-02 | bc_loss=2.49e-03 | dd_loss=1.25e-02
+2026-02-18 09:33:33,402 | INFO | New best: val_loss=8.31e-08 at epoch=162 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:33:33,402 | INFO | epoch=162 | train_loss=6.04e-02 | val_loss=8.31e-08 | pde_loss=3.05e-03 | ic_loss=2.15e-02 | bc_loss=2.31e-03 | dd_loss=2.73e-02
+2026-02-18 09:41:36,892 | INFO | epoch=164 | train_loss=5.77e-02 | val_loss=9.14e-08 | pde_loss=5.45e-03 | ic_loss=2.29e-02 | bc_loss=2.56e-03 | dd_loss=3.09e-01
+2026-02-18 09:49:26,058 | INFO | epoch=166 | train_loss=4.56e-02 | val_loss=8.67e-08 | pde_loss=2.92e-03 | ic_loss=1.88e-02 | bc_loss=1.95e-03 | dd_loss=1.01e-02
+2026-02-18 09:57:29,821 | INFO | New best: val_loss=7.98e-08 at epoch=168 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 09:57:29,821 | INFO | epoch=168 | train_loss=4.96e-02 | val_loss=7.98e-08 | pde_loss=3.28e-03 | ic_loss=2.11e-02 | bc_loss=3.20e-03 | dd_loss=2.75e-02
+2026-02-18 10:05:32,689 | INFO | New best: val_loss=7.86e-08 at epoch=170 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 10:05:32,689 | INFO | epoch=170 | train_loss=5.30e-02 | val_loss=7.86e-08 | pde_loss=2.61e-03 | ic_loss=1.87e-02 | bc_loss=2.51e-03 | dd_loss=1.03e-02
+2026-02-18 10:13:37,621 | INFO | New best: val_loss=7.34e-08 at epoch=172 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 10:13:37,621 | INFO | epoch=172 | train_loss=5.34e-02 | val_loss=7.34e-08 | pde_loss=2.82e-03 | ic_loss=1.83e-02 | bc_loss=2.64e-03 | dd_loss=9.41e-03
+2026-02-18 10:21:41,605 | INFO | New best: val_loss=7.00e-08 at epoch=174 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 10:21:41,605 | INFO | epoch=174 | train_loss=5.28e-02 | val_loss=7.00e-08 | pde_loss=2.45e-03 | ic_loss=1.86e-02 | bc_loss=2.09e-03 | dd_loss=8.33e-03
+2026-02-18 10:29:29,558 | INFO | epoch=176 | train_loss=5.00e-02 | val_loss=7.35e-08 | pde_loss=2.58e-03 | ic_loss=1.94e-02 | bc_loss=1.94e-03 | dd_loss=9.34e-03
+2026-02-18 10:37:32,897 | INFO | epoch=178 | train_loss=6.33e-02 | val_loss=7.40e-08 | pde_loss=3.59e-03 | ic_loss=1.97e-02 | bc_loss=2.84e-03 | dd_loss=2.52e-02
+2026-02-18 10:45:40,749 | INFO | New best: val_loss=6.95e-08 at epoch=180 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 10:45:40,749 | INFO | epoch=180 | train_loss=4.52e-02 | val_loss=6.95e-08 | pde_loss=2.45e-03 | ic_loss=1.92e-02 | bc_loss=1.87e-03 | dd_loss=8.15e-03
+2026-02-18 10:53:52,439 | INFO | New best: val_loss=6.72e-08 at epoch=182 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 10:53:52,439 | INFO | epoch=182 | train_loss=4.89e-02 | val_loss=6.72e-08 | pde_loss=2.25e-03 | ic_loss=1.81e-02 | bc_loss=1.78e-03 | dd_loss=8.54e-03
+2026-02-18 11:02:04,219 | INFO | New best: val_loss=6.64e-08 at epoch=184 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 11:02:04,219 | INFO | epoch=184 | train_loss=5.41e-02 | val_loss=6.64e-08 | pde_loss=2.34e-03 | ic_loss=1.93e-02 | bc_loss=1.58e-03 | dd_loss=9.26e-03
+2026-02-18 11:10:21,652 | INFO | epoch=186 | train_loss=4.80e-02 | val_loss=6.85e-08 | pde_loss=2.31e-03 | ic_loss=1.82e-02 | bc_loss=1.48e-03 | dd_loss=8.44e-03
+2026-02-18 11:18:38,274 | INFO | New best: val_loss=6.18e-08 at epoch=188 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 11:18:38,274 | INFO | epoch=188 | train_loss=4.74e-02 | val_loss=6.18e-08 | pde_loss=2.50e-03 | ic_loss=1.83e-02 | bc_loss=1.72e-03 | dd_loss=8.24e-03
+2026-02-18 11:26:57,525 | INFO | epoch=190 | train_loss=5.47e-02 | val_loss=6.20e-08 | pde_loss=1.13e-02 | ic_loss=2.72e-02 | bc_loss=2.52e-02 | dd_loss=7.89e-01
+2026-02-18 11:35:14,797 | INFO | epoch=192 | train_loss=4.42e-02 | val_loss=7.09e-08 | pde_loss=1.33e-01 | ic_loss=7.47e+00 | bc_loss=1.65e+00 | dd_loss=2.90e+02
+2026-02-18 11:43:24,909 | INFO | New best: val_loss=6.07e-08 at epoch=194 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 11:43:24,909 | INFO | epoch=194 | train_loss=4.47e-02 | val_loss=6.07e-08 | pde_loss=2.07e-03 | ic_loss=1.83e-02 | bc_loss=1.41e-03 | dd_loss=8.18e-03
+2026-02-18 11:51:10,451 | INFO | epoch=196 | train_loss=4.88e-02 | val_loss=6.40e-08 | pde_loss=2.03e-03 | ic_loss=1.94e-02 | bc_loss=1.49e-03 | dd_loss=8.91e-03
+2026-02-18 11:59:27,362 | INFO | New best: val_loss=5.84e-08 at epoch=198 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 11:59:27,362 | INFO | epoch=198 | train_loss=4.48e-02 | val_loss=5.84e-08 | pde_loss=2.11e-03 | ic_loss=1.73e-02 | bc_loss=1.66e-03 | dd_loss=8.30e-03
+2026-02-18 12:07:38,653 | INFO | epoch=200 | train_loss=4.70e-02 | val_loss=6.22e-08 | pde_loss=1.93e-03 | ic_loss=1.75e-02 | bc_loss=1.44e-03 | dd_loss=7.72e-03
+2026-02-18 12:16:02,963 | INFO | epoch=202 | train_loss=4.77e-02 | val_loss=6.22e-08 | pde_loss=2.03e-03 | ic_loss=1.79e-02 | bc_loss=1.55e-03 | dd_loss=8.47e-03
+2026-02-18 12:23:42,657 | INFO | New best: val_loss=5.56e-08 at epoch=204 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 12:23:42,657 | INFO | epoch=204 | train_loss=4.11e-02 | val_loss=5.56e-08 | pde_loss=1.93e-03 | ic_loss=1.39e-02 | bc_loss=1.50e-03 | dd_loss=7.36e-03
+2026-02-18 12:31:11,863 | INFO | New best: val_loss=5.54e-08 at epoch=206 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 12:31:11,863 | INFO | epoch=206 | train_loss=4.32e-02 | val_loss=5.54e-08 | pde_loss=3.62e+03 | ic_loss=7.84e+00 | bc_loss=4.06e+01 | dd_loss=6.53e+02
+2026-02-18 12:39:28,815 | INFO | New best: val_loss=5.44e-08 at epoch=208 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 12:39:28,815 | INFO | epoch=208 | train_loss=4.86e-02 | val_loss=5.44e-08 | pde_loss=4.66e+03 | ic_loss=1.02e+01 | bc_loss=9.03e-02 | dd_loss=3.80e+03
+2026-02-18 12:47:50,298 | INFO | New best: val_loss=5.34e-08 at epoch=210 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 12:47:50,298 | INFO | epoch=210 | train_loss=4.95e-02 | val_loss=5.34e-08 | pde_loss=2.00e-03 | ic_loss=1.75e-02 | bc_loss=1.36e-03 | dd_loss=7.54e-03
+2026-02-18 12:56:14,838 | INFO | epoch=212 | train_loss=4.18e-02 | val_loss=5.37e-08 | pde_loss=1.93e-03 | ic_loss=1.80e-02 | bc_loss=1.63e-03 | dd_loss=6.72e-03
+2026-02-18 13:04:15,576 | INFO | epoch=214 | train_loss=5.11e-02 | val_loss=5.69e-08 | pde_loss=2.04e-03 | ic_loss=1.78e-02 | bc_loss=1.80e-03 | dd_loss=8.72e-03
+2026-02-18 13:12:31,049 | INFO | epoch=216 | train_loss=4.30e-02 | val_loss=5.40e-08 | pde_loss=1.90e-03 | ic_loss=1.79e-02 | bc_loss=1.54e-03 | dd_loss=6.65e-03
+2026-02-18 13:20:04,852 | INFO | epoch=218 | train_loss=4.36e-02 | val_loss=6.39e-08 | pde_loss=1.80e+00 | ic_loss=1.77e+00 | bc_loss=5.98e-02 | dd_loss=1.35e+02
+2026-02-18 13:28:31,575 | INFO | epoch=220 | train_loss=4.56e-02 | val_loss=5.38e-08 | pde_loss=1.92e-03 | ic_loss=1.70e-02 | bc_loss=1.83e-03 | dd_loss=7.70e-03
+2026-02-18 13:37:13,502 | INFO | epoch=222 | train_loss=4.81e-02 | val_loss=5.38e-08 | pde_loss=2.15e-03 | ic_loss=1.76e-02 | bc_loss=1.86e-03 | dd_loss=8.77e-03
+2026-02-18 13:45:10,168 | INFO | epoch=224 | train_loss=4.06e-02 | val_loss=5.56e-08 | pde_loss=1.78e-03 | ic_loss=1.73e-02 | bc_loss=1.41e-03 | dd_loss=6.55e-03
+2026-02-18 13:53:47,574 | INFO | New best: val_loss=5.30e-08 at epoch=226 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 13:53:47,574 | INFO | epoch=226 | train_loss=4.00e-02 | val_loss=5.30e-08 | pde_loss=1.79e-03 | ic_loss=1.71e-02 | bc_loss=2.06e-03 | dd_loss=7.58e-03
+2026-02-18 14:01:54,603 | INFO | New best: val_loss=5.20e-08 at epoch=228 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 14:01:54,604 | INFO | epoch=228 | train_loss=3.76e-02 | val_loss=5.20e-08 | pde_loss=2.00e-03 | ic_loss=1.75e-02 | bc_loss=1.51e-03 | dd_loss=6.34e-03
+2026-02-18 14:10:14,125 | INFO | epoch=230 | train_loss=5.16e-02 | val_loss=5.39e-08 | pde_loss=1.83e-01 | ic_loss=4.89e-02 | bc_loss=8.36e-03 | dd_loss=7.43e-01
+2026-02-18 14:18:14,219 | INFO | New best: val_loss=4.95e-08 at epoch=232 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 14:18:14,219 | INFO | epoch=232 | train_loss=4.70e-02 | val_loss=4.95e-08 | pde_loss=6.23e-01 | ic_loss=3.69e-01 | bc_loss=1.70e-01 | dd_loss=2.22e+01
+2026-02-18 14:26:23,584 | INFO | epoch=234 | train_loss=4.13e-02 | val_loss=5.25e-08 | pde_loss=1.87e-03 | ic_loss=1.69e-02 | bc_loss=2.01e-03 | dd_loss=7.07e-03
+2026-02-18 14:34:21,696 | INFO | epoch=236 | train_loss=4.12e-02 | val_loss=5.42e-08 | pde_loss=1.76e-03 | ic_loss=1.85e-02 | bc_loss=1.52e-03 | dd_loss=6.42e-03
+2026-02-18 14:42:52,482 | INFO | New best: val_loss=4.72e-08 at epoch=238 -> runs\Positive_004\checkpoints\best.pt
+2026-02-18 14:42:52,483 | INFO | epoch=238 | train_loss=3.76e-02 | val_loss=4.72e-08 | pde_loss=1.77e-03 | ic_loss=1.61e-02 | bc_loss=1.38e-03 | dd_loss=5.60e-03
+2026-02-18 14:51:06,793 | INFO | epoch=240 | train_loss=4.00e-02 | val_loss=4.96e-08 | pde_loss=1.80e-03 | ic_loss=1.72e-02 | bc_loss=1.16e-03 | dd_loss=6.71e-03
+2026-02-18 14:59:11,969 | INFO | epoch=242 | train_loss=4.52e-02 | val_loss=4.96e-08 | pde_loss=1.76e-03 | ic_loss=1.80e-02 | bc_loss=1.32e-03 | dd_loss=6.47e-03

@@ -1,0 +1,15 @@
+{
+  "filter": "EM Joint UKF",
+  "pm": "Mohtat2020",
+  "experiment": "exp3",
+  "CYCLE_START": 1,
+  "CYCLE_END": 150,
+  "noise_std": 0.001,
+  "T_w": 10,
+  "n_lli_init_guess_mol": 0.0,
+  "SOH_source": "capacity",
+  "DETAIL_EVERY": 20,
+  "Initial_capacity_Ah": 4.9678895324547865,
+  "T_amb": 40.0,
+  "N_cycles_total": 150
+}

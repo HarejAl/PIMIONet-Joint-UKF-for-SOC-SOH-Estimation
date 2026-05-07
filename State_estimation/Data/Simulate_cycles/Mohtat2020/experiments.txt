@@ -1,0 +1,4 @@
+exp1: DFN (Mohtat2020) @ 10°C  —  65 cycles  —  CC-CV @ 1CR  —  concentrations: yes
+exp2: DFN (Mohtat2020) @ 25°C  —  109 cycles  —  CC-CV @ 1CR  —  concentrations: yes
+exp3: DFN (Mohtat2020) @ 40°C  —  150 cycles  —  CC-CV @ 1CR  —  concentrations: yes
+exp5: SPMe (Mohtat2020) @ 10°C  —  37 cycles  —  DST @ 2CR @ 1CR  —  concentrations: no
